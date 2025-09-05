@@ -1,18 +1,13 @@
-# Resume Ranking Application
 
-[![Development](https://github.com/vectornguyen76/resume-ranking/actions/workflows/development_pipeline.yml/badge.svg)](https://github.com/vectornguyen76/resume-ranking/actions/workflows/development_pipeline.yml)
-[![Staging](https://github.com/vectornguyen76/resume-ranking/actions/workflows/staging_pipeline.yml/badge.svg)](https://github.com/vectornguyen76/resume-ranking/actions/workflows/staging_pipeline.yml)
-[![Production](https://github.com/vectornguyen76/resume-ranking/actions/workflows/production_pipeline.yml/badge.svg)](https://github.com/vectornguyen76/resume-ranking/actions/workflows/production_pipeline.yml)
+# NextHire – AI-Powered Resume Ranking Tool
 
 ## Overview
 
-The Resume Ranking Application is an AI-powered recruitment tool that leverages Large Language Models (LLM) and advanced NLP techniques to automatically evaluate, analyze, and rank resumes based on job requirements. Built with FastAPI, Next.js, and OpenAI's GPT models, it provides intelligent candidate-job matching with detailed scoring and analysis.
+**NextHire** is a smart recruitment support tool that uses **Large Language Models (LLMs)** and **Natural Language Processing (NLP)** techniques to analyze resumes and match them with job descriptions. The system is designed to help recruiters or students working on hiring-related research by providing **automated scoring, ranking, and analysis of candidates**.
 
-## Demo Video
+This project was developed as part of a **college-level AI application project**, with a focus on combining **backend development, frontend design, and AI/ML integration**.
 
-[![Resume Ranking Application Demo](https://img.youtube.com/vi/Gd178Pd48Q4/0.jpg)](https://youtu.be/Gd178Pd48Q4)
-
-Click the image above to watch the demo video on YouTube.
+---
 
 ## Architecture
 
@@ -22,94 +17,78 @@ Click the image above to watch the demo video on YouTube.
   <em>System Architecture</em>
 </p>
 
+---
+
 ## Key Technologies
 
-- **Backend**: FastAPI, Flask, MongoDB
-- **Frontend**: Next.js, TypeScript, TailwindCSS
-- **AI/ML**: OpenAI GPT models, LangChain
-- **Infrastructure**: Docker, Nginx, GitHub Actions, AWS
+* **Backend**: FastAPI, Flask, MongoDB
+* **Frontend**: Next.js, TypeScript, TailwindCSS
+* **AI/ML**: OpenAI GPT models, LangChain
+* **Infrastructure**: Docker, Nginx, GitHub Actions, AWS
+
+---
 
 ## Features
 
-### Job Description Analysis
+### 1. Job Description Analysis
 
-- **Intelligent JD Parsing**:
-  - Extracts key requirements, skills, and qualifications using LLM
-  - Structures data into standardized format for matching
-  - Supports multiple languages through GPT's multilingual capabilities
-  - Average processing time: 3 seconds
+* Extracts key skills and requirements from job descriptions.
+* Converts unstructured job postings into structured data.
+* Supports multiple languages.
 
-### Resume Analysis
+### 2. Resume Analysis
 
-- **Advanced CV Processing**:
-  - Handles PDF and Word documents
-  - Extracts and structures candidate information using LLM
-  - Identifies skills, experience, and qualifications
-  - Supports multilingual resumes
-  - Average processing time: 5-10 seconds
+* Processes **PDF** and **Word** resumes.
+* Identifies candidate skills, education, and experience.
+* Handles resumes in different languages.
 
-### AI-Powered Matching
+### 3. Candidate-Job Matching
 
-- **Sophisticated Matching Algorithm**:
-  - Uses LangChain for orchestrating complex LLM operations
-  - Function calling for structured data extraction
-  - Semantic understanding of job requirements and candidate qualifications
-  - Many-to-many relationship support
-  - Average processing time: 3-5 seconds
+* Uses semantic understanding with LLMs for accurate matching.
+* Handles many-to-many relationships between resumes and jobs.
+* Average processing time: 3–5 seconds.
 
-### Intelligent Ranking
+### 4. Ranking and Feedback
 
-- **Smart Evaluation System**:
-  - Generates detailed match analysis using GPT models
-  - Provides scoring based on multiple criteria
-  - Offers AI-generated feedback and comments
-  - Ranks candidates based on overall fit
+* Generates **match scores** for each candidate.
+* Provides **AI-driven feedback** on strengths and gaps.
+* Produces a ranked list of candidates based on job fit.
 
-## Technical Features
+---
 
-- **FastAPI Integration**:
+## Technical Highlights
 
-  - Async request handling
-  - Automatic API documentation with Swagger UI
-  - Type validation with Pydantic models
+* **FastAPI**: Async APIs, automatic docs, Pydantic validation.
+* **LangChain**: Custom prompt engineering, structured outputs.
+* **OpenAI Models**: Used for structured data extraction and ranking logic.
+* **CI/CD**: Docker + GitHub Actions for automated builds and testing.
 
-- **LangChain Implementation**:
-
-  - Custom prompt engineering
-  - Structured output parsing
-  - Chain of thought reasoning
-
-- **OpenAI Function Calling**:
-  - Structured data extraction
-  - Consistent output formatting
-  - Enhanced control over LLM responses
-
-## Documentation
-
-Detailed documentation on system architecture, API endpoints, and configuration options is available in the [User Guide](./assets/presentation.pdf).
+---
 
 ## Getting Started
 
-1. **Clone the Repository**:
+1. **Clone the Repository**
 
    ```bash
    git clone https://github.com/vectornguyen76/resume-ranking.git
    ```
 
-2. **Configure Environment**:
+2. **Set Up Environment**
 
-   - Set up OpenAI API key:
+   * Configure API key:
+
      ```bash
      # analysis_service/.env
      OPENAI_API_KEY="your-key"
      ```
-   - Configure frontend API URL:
+   * Configure frontend API URL:
+
      ```bash
      # frontend/.env.production
      NEXT_PUBLIC_API_URL=http://<your-ip-address>/backend
      ```
 
-3. **Build and Run**:
+3. **Build and Run**
 
    ```bash
    cd resume-ranking
@@ -117,33 +96,24 @@ Detailed documentation on system architecture, API endpoints, and configuration 
    docker compose up
    ```
 
-4. **Access Application**:
-   - Frontend: `http://your-ip-address`
+4. **Access Application**
 
-## Development
+   * Open your browser and go to:
 
-- **Code Quality**:
+     ```
+     http://your-ip-address
+     ```
 
-  - Ruff for Python linting
-  - ESLint for TypeScript/JavaScript
-  - Pre-commit hooks for code formatting
+---
 
-- **Testing**:
+## Development and Testing
 
-  - Unit tests with pytest
-  - Integration tests for API endpoints
-  - Frontend testing with React Testing Library
+* **Linting & Code Quality**: Ruff (Python), ESLint (JS/TS).
+* **Testing**: pytest for backend, React Testing Library for frontend.
+* **Automation**: Pre-commit hooks + GitHub Actions CI/CD.
 
-- **CI/CD**:
-  - Automated testing with GitHub Actions
-  - Docker image builds
-  - Deployment automation
+---
 
-## Contributors
+NextHire demonstrates how AI can make recruitment faster, smarter, and more efficient. It also serves as a great college-level project for learning about full-stack development, AI integration, and modern deployment pipelines.
 
-- [Pham Phu Ngoc Trai](https://github.com/jayllfpt)
-- [Vector Nguyen](https://github.com/vectornguyen76)
 
-## License
-
-This project is licensed under the [MIT License](LICENSE).
